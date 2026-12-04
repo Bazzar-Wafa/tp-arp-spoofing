@@ -1,0 +1,6 @@
+configure terminal
+ip dhcp snooping
+ip dhcp snooping vlan 1
+ip arp inspection vlan 1
+end
+write memory
